@@ -1,0 +1,38 @@
+name: Feedback
+description: Tell the developer about a problem, an idea, or something you liked.
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for writing. VisionPath is a prototype made by one developer.
+
+        **This is not for emergencies.** In an emergency use SOS in the app or call 112.
+
+        Issues are public. Please do not write private details such as a phone number, an address or where you live.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - Problem
+        - Idea
+        - Praise
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      description: For a problem, say what you did, what you expected and what happened.
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: App and Android version
+      description: Optional. You find the app version on the About tab of the app.
+      placeholder: VisionPath Link 0.2.0, Android 16
+    validations:
+      required: false

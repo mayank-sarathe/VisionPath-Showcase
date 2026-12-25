@@ -12,7 +12,6 @@ This file lists who made VisionPath and every third-party component, data source
 ## 1. Who made VisionPath
 
 - **Creator, designer and developer:** Mayank Sarathe (Dynamic_Mack), https://github.com/mayank-sarathe. He is the sole author of the firmware, the tools, the hardware design, the app, the core library, the backend, the website, the concept cane design and the documents.
-- **Industry supervisor:** Jatin Mukesh Babariya, Director and CTO, Shreeji i-Tech. Supervision and guidance only. He wrote no code and holds no rights in the work.
 - **Project context:** MCA Semester III Minor Project (Project-I / MCA20-381), joint MCA programme of the Indian Institute of Technology Patna and the Indian Institute of Information Technology Ranchi, academic year 2026-27. The institutes are named as the context of the project. No endorsement by either institute is implied. Their logos appear only on the cover of the academic report.
 
 There are no other authors or contributors.
@@ -51,7 +50,7 @@ The libraries are not stored in this repository. They are installed from their o
 | Component | Version | Where it is used | Licence |
 |---|---|---|---|
 | [three.js](https://threejs.org) and its `OrbitControls` | r160 | The 3D model of the concept cane: `02_docs/cane_design/vendor`, `web/vendor`, and inlined in the app | MIT, Copyright (c) 2010-2023 three.js authors. |
-| [Leaflet](https://leafletjs.com) | 1.9.4 | The map in the app's Navigate tab. It is loaded from unpkg.com when the map opens | BSD-2-Clause, Copyright (c) Volodymyr Agafonkin and contributors |
+| [Leaflet](https://leafletjs.com) | 1.9.4 | The map in the app's Navigate tab. It is bundled in the app | BSD-2-Clause, Copyright (c) Volodymyr Agafonkin and contributors |
 
 ## 5. Map data and online services
 

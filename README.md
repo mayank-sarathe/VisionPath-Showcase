@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="02_docs/report/figures/img/logo_visionpath.png" alt="VisionPath" width="120">
+  <img src="02_docs/readme/banner.webp" alt="VisionPath. A low-cost smart white cane that senses ahead at head, knee and ground level. Prototype, MCA Semester III, IIT Patna and IIIT Ranchi." width="100%">
 </p>
-
-<h1 align="center">VisionPath</h1>
 
 <p align="center">
   <b>A low-cost smart white cane that senses ahead at head, knee and ground level.</b><br>
@@ -21,19 +19,21 @@
 
 <p align="center">
   <a href="#why-visionpath">Why</a> ·
+  <a href="#support-visionpath">Support</a> ·
+  <a href="#about-the-developer">About</a> ·
   <a href="#where-it-stands-today">Status</a> ·
   <a href="#visionpath-link-the-phone-app">Screenshots</a> ·
+  <a href="#what-you-get">Features</a> ·
+  <a href="#the-website">Website</a> ·
   <a href="#how-visionpath-compares">Comparison</a> ·
   <a href="#test-results">Results</a> ·
   <a href="#test-builds">Test builds</a> ·
   <a href="#privacy-and-security">Privacy</a> ·
-  <a href="#support-visionpath">Support</a> ·
-  <a href="#about-the-developer">About</a> ·
   <a href="#credits-and-licence">Credits</a>
 </p>
 
 <p align="center">
-  <img src="02_docs/readme/hero.jpg" alt="The VisionPath concept cane with its three sensing beams, next to four screenshots of the VisionPath Link app: home, walking steps, help centre and the Me page" width="100%">
+  <img src="02_docs/readme/hero.webp" alt="The VisionPath concept cane with its three sensing beams, next to four screenshots of the VisionPath Link app: home, walking steps, help centre and the Me page" width="100%">
 </p>
 
 <p align="center"><sub>Left: the design for the next cane, a concept that is not built yet. Right: real screenshots of the prototype app. The cane that exists today is a set of modules clamped to a white cane.</sub></p>
@@ -42,7 +42,7 @@
 
 > **About this page.** This repository is the public showcase of VisionPath: this page and its pictures. The source code, the documents and the test builds are in a private repository. All rights reserved. See [LICENSE](LICENSE).
 
----
+<p align="center"><img src="02_docs/readme/sec_why.webp" alt="A cane feels only what its tip touches." width="100%"></p>
 
 ## Why VisionPath
 
@@ -58,14 +58,62 @@ VisionPath is a small add-on for the cane that looks ahead:
 4. **It works alone.** The cane senses, decides and vibrates by itself. No phone, no internet, no account. The phone app adds comfort and can never mute an alert.
 
 <p align="center">
-  <img src="02_docs/readme/fig_sensing.png" alt="A person with a white cane. Three beams leave the cane: head and chest, knee, and ground ahead. A probe at the tip feels water. Alerts go to the hand by vibration." width="92%">
+  <img src="02_docs/readme/fig_sensing.webp" alt="A person with a white cane. Three beams leave the cane: head and chest, knee, and ground ahead. A probe at the tip feels water. Alerts go to the hand by vibration." width="92%">
 </p>
 
 VisionPath is not the first affordable electronic cane. Low-cost add-ons made in India already exist and are used by many people. What VisionPath tries to add is a different signal for each body level, alerts that stay few in a crowd, a water warning, and one system that can later include a caregiver and smart glasses. See [How VisionPath compares](#how-visionpath-compares).
 
-> **Honest note.** VisionPath is a student prototype. It is not a product and not a medical device. **It has not been tested with blind or low-vision people.** Every result on this page comes from a bench test, a test on the chip, a computer simulation, or one live test with one cane and one tablet. It supports a white cane and mobility training and never replaces them. It does not detect drops such as steps down, kerbs and holes. See [Where it stands today](#where-it-stands-today) and [Known limits](#known-limits).
+> **Honest note.** VisionPath is a student prototype. It is not a product and not a medical device. **It has not been tested with blind or low-vision people.** Every result on this page comes from a bench test, a test on the chip, a computer simulation, or live tests with one cane and one tablet. It supports a white cane and mobility training and never replaces them. It does not detect drops such as steps down, kerbs and holes. See [Where it stands today](#where-it-stands-today) and [Known limits](#known-limits).
 
----
+<p align="center"><img src="02_docs/readme/sec_support.webp" alt="One developer, one project." width="100%"></p>
+
+## Support VisionPath
+
+VisionPath is built by **one person**, as a student project. If you think a cane like this should exist, here is how you can help.
+
+<table>
+<tr>
+<td width="24%" valign="top"><img src="02_docs/app/screens/ui7_support.jpg" alt="The Support tab of the app: Support VisionPath, join the Discord community, tell a friend"><br><sub><b>Support.</b> The same list lives inside the app: join the Discord, tell a friend, follow the developer.</sub></td>
+<td width="24%" valign="top"><img src="02_docs/app/screens/ui7_about.jpg" alt="The About tab of the app: VisionPath Link, prototype version 0.2.0, created and developed by Mayank Sarathe"><br><sub><b>About.</b> Who made VisionPath, the version, and where to find the developer.</sub></td>
+<td valign="top">
+
+- **Star this page** on [GitHub](https://github.com/mayank-sarathe/VisionPath-Showcase) and follow the [developer](https://github.com/mayank-sarathe). It is the simplest way for others to find it.
+- **Join the Dynamic Mack Discord** and say hello: [discord.gg/jEbw6UYEkN](https://discord.gg/jEbw6UYEkN).
+- **Tell someone who should know.** A mobility instructor, a teacher at a school for the blind, an eye hospital, an NGO. Their advice shapes the trials.
+- **Share what does not work.** If you are blind or have low vision, or care for someone who is, tell the developer what a cane like this must never get wrong.
+- **Follow** [Instagram](https://www.instagram.com/dynamic_mack) and [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) for progress.
+- **Donate.** Donations are always optional and never unlock anything. **A donation page is being set up. When it is live it will appear here, as a badge at the top of this page, and inside the app.**
+
+</td>
+</tr>
+</table>
+
+<!-- DONATE: when a donation page exists, add its badge next to SUPPORT at the top, replace the "Donate" bullet above with the link, and add the same link to the Support page inside VisionPath Link. -->
+
+<p align="center"><img src="02_docs/readme/sec_about.webp" alt="Who made VisionPath." width="100%"></p>
+
+## About the developer
+
+<table>
+<tr>
+<td width="110" valign="top"><img src="02_docs/author.jpg" width="96" height="96" alt="Mayank Sarathe"></td>
+<td valign="top">
+
+### Made by [**Mayank Sarathe**](https://github.com/mayank-sarathe) · *Dynamic_Mack*
+
+VisionPath is designed, written, built and tested by **Mayank Sarathe**: the firmware, the test tools, the hardware, the app, the backend, the website and the documents. He is an MCA student in the joint programme of IIT Patna and IIIT Ranchi. He also makes [MackDex](https://github.com/mayank-sarathe/MackDex) and [Mack Web Browser](https://github.com/mayank-sarathe/Mack-Web-Browser).
+
+[GitHub](https://github.com/mayank-sarathe) · [Instagram @dynamic_mack](https://www.instagram.com/dynamic_mack) · [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) · [Discord](https://discord.gg/jEbw6UYEkN)
+
+</td>
+</tr>
+</table>
+
+**Credits in short.** Mayank Sarathe is the sole creator, designer and developer of VisionPath. Nobody else wrote any part of it. The libraries, the map services and the project context are listed in [Credits and licence](#credits-and-licence).
+
+If you write about VisionPath in a video, a post or a paper, a mention of **Mayank Sarathe (Dynamic_Mack)** is the credit that helps most.
+
+<p align="center"><img src="02_docs/readme/sec_status.webp" alt="What works today, and what does not yet." width="100%"></p>
 
 ## Where it stands today
 
@@ -83,10 +131,11 @@ VisionPath is an MCA Semester III project in the joint programme of IIT Patna an
 | 41 of 41 | on-chip safety and mode checks pass | Fact, real chip |
 | 116 of 116 | software tests pass (core 22, backend 30, navigation logic 64) | Fact |
 | 253 | simulated walks for each of two firmware versions | Simulation |
-| 10 per second | live readings from the real cane over an encrypted link, 25 December 2026 | Fact, one session |
+| 10 per second | live readings from the real cane over an encrypted link, 25 December 2026 | Fact, first live session |
+| 2 | live sessions with the real cane, both on 25 December 2026, same cane and same tablet | Fact |
 | 0 | trials with blind or low-vision people | Not done |
 
----
+<p align="center"><img src="02_docs/readme/sec_cane.webp" alt="Three sensors, one motor, one small chip." width="100%"></p>
 
 ## The cane
 
@@ -107,7 +156,7 @@ The prototype is one ESP32 DevKit and common modules on a white cane. There is n
 Obstacles use vibration only, so hearing stays free for traffic. Sound is kept for system messages. The speaker plays tones, not speech.
 
 <p align="center">
-  <img src="02_docs/readme/fig_haptic_language.png" alt="The haptic language: three quick taps for head, two thumps for knee, one long thump for ground, a rattle for water. Strength rises as the obstacle comes closer." width="92%">
+  <img src="02_docs/readme/fig_haptic_language.webp" alt="The haptic language: three quick taps for head, two thumps for knee, one long thump for ground, a rattle for water. Strength rises as the obstacle comes closer." width="92%">
 </p>
 
 | You feel | It means |
@@ -123,7 +172,7 @@ Obstacles use vibration only, so hearing stays free for traffic. Sound is kept f
 Normal mode is for quiet places and reports objects up to 130 cm (knee and ground) or 150 cm (head). Street mode is for crowds: it reports only what is close, announces a staying obstacle once, then only ticks softly. The cane switches by itself. Two taps on the button switch by hand.
 
 <p align="center">
-  <img src="02_docs/readme/fig_modes.png" alt="Normal and Street modes and the rules for automatic switching between them" width="92%">
+  <img src="02_docs/readme/fig_modes.webp" alt="Normal and Street modes and the rules for automatic switching between them" width="92%">
 </p>
 
 ### The cane is always in charge
@@ -131,7 +180,7 @@ Normal mode is for quiet places and reports objects up to 130 cm (knee and groun
 The phone, the glasses and a caregiver are never in the safety loop. A hint from outside may add a warning. It can never mute or delay the cane's own alerts.
 
 <p align="center">
-  <img src="02_docs/readme/fig_safety_loop.png" alt="The warning loop is closed inside the cane. The phone, the glasses, the caregiver and the cloud sit outside it." width="92%">
+  <img src="02_docs/readme/fig_safety_loop.webp" alt="The warning loop is closed inside the cane. The phone, the glasses, the caregiver and the cloud sit outside it." width="92%">
 </p>
 
 <details>
@@ -161,118 +210,465 @@ The phone, the glasses and a caregiver are never in the safety loop. A hint from
 
 </details>
 
----
+<p align="center"><img src="02_docs/readme/sec_app.webp" alt="The app adds comfort. The cane keeps warning." width="100%"></p>
 
 ## VisionPath Link, the phone app
 
 VisionPath Link is the Android app for the cane. It is written in TypeScript with React Native and Expo. It has one profile and two views: one for the person who holds the cane and one for a caregiver. In this prototype both views live on one phone, and the data stays on that phone.
 
-The names in the screenshots are sample data. Place names are blurred.
+The names in the screenshots (Ravi Sharma, Meera Sharma) are made-up sample data. "VisionPath F0CC" is the cane's own Bluetooth name. Real place names are covered with solid bars. The newest screenshots are from the release build on the test tablet, with the real cane connected.
 
 ### The opening
 
 <p align="center">
-  <img src="02_docs/app/VisionPath_Link_splash_storyboard.jpg" alt="Storyboard of the opening animation: the VisionPath wordmark, the logo turning into a navigation arrow, and a person with a white cane walking over it" width="100%">
+  <img src="02_docs/app/VisionPath_Link_splash_storyboard.jpg" alt="Storyboard of the opening animation of VisionPath Link" width="100%">
 </p>
 
-<sub><b>Opening animation.</b> The wordmark with the logo as its V, the logo turning into a navigation arrow, and a person with a white cane walking over it. A tap skips it. Reduce motion and screen readers get a short still version.</sub>
+<sub><b>Opening animation.</b> Key moments of the opening, from first picture to last. It is still being reworked. A tap skips it. Reduce motion and screen readers get a short still version.</sub>
 
 ### The cane user
 
+<p align="center">
+  <img src="02_docs/readme/app_user.webp" alt="Four app screens: home with the 3D cane in a demo loop, the pairing sheet, home with the real cane connected, and the My cane page" width="100%">
+</p>
+
 <table>
 <tr>
-<td width="25%"><img src="02_docs/app/screens/ui6_home.jpg" alt="Home screen with the 3D cane, no cane connected"><br><sub><b>Home.</b> The 3D cane can be turned and folded. It works without the internet. Here no cane is connected.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_pair.jpg" alt="Pairing sheet with a 30 second countdown"><br><sub><b>Pairing.</b> Five taps on the cane open a 30-second window. The sheet says to pair in a place you trust.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_home_connected.jpg" alt="Home screen with the real cane connected, all three levels Clear"><br><sub><b>Real cane connected.</b> Head, knee and ground read Clear over Bluetooth. From the first design pass, drawn in a phone frame on the tablet.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_cane_readings.jpg" alt="Cane details: readings, water at the tip, alert mode"><br><sub><b>Cane details.</b> Readings, water at the tip and the alert mode. The 100 % is a fixed value: no battery gauge is fitted yet.</sub></td>
+<td width="25%" valign="top"><sub><b>Home, no cane.</b> The 3D cane runs a demo loop under a tag that says "Demo, not live". The readouts stay empty.</sub></td>
+<td width="25%" valign="top"><sub><b>Pairing.</b> Five taps on the cane open a 30-second window. The sheet says to pair in a place you trust.</sub></td>
+<td width="25%" valign="top"><sub><b>Real cane connected.</b> Live readings from the real cane: ground 28 cm, shown as danger. The 100 % battery is a fixed value: no gauge is fitted yet.</sub></td>
+<td width="25%" valign="top"><sub><b>My cane.</b> Readings, water at the tip, the alert mode and the controls.</sub></td>
+</tr>
+</table>
+
+### Refresh, sensor health and adding a device
+
+<p align="center">
+  <img src="02_docs/readme/app_live.webp" alt="Four app screens: pull to refresh with the logo on a path, the cane found again, the sensor health list, and the Add a device sheet" width="100%">
+</p>
+
+<table>
+<tr>
+<td width="25%" valign="top"><sub><b>Pull to refresh.</b> The logo travels on a path while you pull. On Home, a pull checks for the cane again.</sub></td>
+<td width="25%" valign="top"><sub><b>Cane found again.</b> After the pull the app reconnected to the real cane, which this tablet already knew.</sub></td>
+<td width="25%" valign="top"><sub><b>Sensor health.</b> An honest list. In this session the head and knee sensors reported Off and the ground sensor Working. The cause is not known yet.</sub></td>
+<td width="25%" valign="top"><sub><b>Add a device.</b> A cane, and headphones or a speaker, work now. A caregiver's phone, smart glasses and a smartwatch are marked Planned.</sub></td>
 </tr>
 </table>
 
 ### Navigate and devices
 
+<p align="center">
+  <img src="02_docs/readme/app_navigate.webp" alt="Four app screens: the Navigate tab, a destination sheet, walking steps, and the Devices tab" width="100%">
+</p>
+
 <table>
 <tr>
-<td width="25%"><img src="02_docs/app/screens/ui6_navigate.jpg" alt="Navigate tab: find a place and saved places"><br><sub><b>Navigate.</b> Find a place by name or pick a saved one. The screen says what leaves the phone.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_route_walk.jpg" alt="A landmark route: Home to bus stop, step 1 of 5"><br><sub><b>Landmark route.</b> A short list of landmarks, written once and stepped through with one large button. From the first design pass.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_walk.jpg" alt="Walking steps: walk 240 metres, then turn right"><br><sub><b>Walking steps.</b> One step at a time, in large type and spoken. A long walk is flagged. Walking a route outdoors is not verified.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_devices.jpg" alt="Devices tab: the cane, add a device, glasses and watch marked planned"><br><sub><b>Devices.</b> The cane, another cane, earphones. Smart glasses and a watch are marked Planned.</sub></td>
+<td width="25%" valign="top"><sub><b>Navigate.</b> Find a place by name or pick a saved one. The screen says what leaves the phone.</sub></td>
+<td width="25%" valign="top"><sub><b>A destination.</b> Walk here with spoken steps, hand it to Google Maps, or save it as a place. The name and address are covered.</sub></td>
+<td width="25%" valign="top"><sub><b>Walking steps.</b> One step at a time, in large type and spoken. A long walk is flagged. Walking a route outdoors is not verified.</sub></td>
+<td width="25%" valign="top"><sub><b>Devices.</b> The connected cane with its firmware number, an "Add a device" button, and the list of my devices.</sub></td>
 </tr>
 </table>
 
 ### Accessibility first
 
+<p align="center">
+  <img src="02_docs/readme/app_access.webp" alt="Four app screens: accessibility settings, the same page with text at 130 percent, hearing and touch settings, and the home screen in Hindi" width="100%">
+</p>
+
 <table>
 <tr>
-<td width="25%"><img src="02_docs/app/screens/ui6_access.jpg" alt="Accessibility settings: text size, bold text, high contrast"><br><sub><b>Accessibility.</b> Text size from 85 to 150 %, bold text, high contrast and reduce motion.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_access_large.jpg" alt="The same page with text at 130 percent"><br><sub><b>Text at 130 %.</b> One setting changes every screen. It adds to the font size set in Android.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_access_speech.jpg" alt="Hearing and touch settings: vibration, speak alerts aloud, TalkBack status"><br><sub><b>Hearing and touch.</b> An optional buzz on each press, alerts spoken aloud, and the TalkBack status.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_hindi_home.jpg" alt="Home screen in Hindi"><br><sub><b>Hindi.</b> Every screen has Hindi text. A native reader has not checked the wording yet.</sub></td>
+<td width="25%" valign="top"><sub><b>Accessibility.</b> Text size from 85 to 150 %, bold text, high contrast and reduce motion.</sub></td>
+<td width="25%" valign="top"><sub><b>Text at 130 %.</b> One setting changes every screen. It adds to the font size set in Android.</sub></td>
+<td width="25%" valign="top"><sub><b>Hearing and touch.</b> An optional buzz on each press, alerts spoken aloud, and the TalkBack status.</sub></td>
+<td width="25%" valign="top"><sub><b>Hindi.</b> Every screen has Hindi text. A native reader has not checked the wording yet.</sub></td>
 </tr>
 </table>
 
 ### Help, alerts, Me and SOS
 
+<p align="center">
+  <img src="02_docs/readme/app_help.webp" alt="Four app screens: the help centre, My alerts, the Me page, and the red SOS countdown" width="100%">
+</p>
+
 <table>
 <tr>
-<td width="25%"><img src="02_docs/app/screens/ui6_help.jpg" alt="Help centre with a Listen button on each answer"><br><sub><b>Help centre.</b> Short answers in plain words. Each one has a Listen button.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_alerts.jpg" alt="My alerts: the person chooses what they are told about"><br><sub><b>My alerts.</b> Each person chooses their own alerts. A caregiver cannot change this list.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui6_me.jpg" alt="Me page: profile, who can see where I am, pause sharing"><br><sub><b>Me.</b> Who can see where I am: Off, Trips only or Always. Pausing never needs permission.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_sos_countdown.jpg" alt="Red SOS countdown with a Cancel, I am fine button"><br><sub><b>SOS.</b> Slide or hold, then a countdown. One tap cancels. The countdown and the cancel were tried; the dialer step was not run.</sub></td>
+<td width="25%" valign="top"><sub><b>Help centre.</b> Short answers in plain words. Each one has a Listen button.</sub></td>
+<td width="25%" valign="top"><sub><b>My alerts.</b> Each person chooses their own alerts. A caregiver cannot change this list.</sub></td>
+<td width="25%" valign="top"><sub><b>Me.</b> Who can see where I am: Off, Trips only or Always. Pausing never needs permission.</sub></td>
+<td width="25%" valign="top"><sub><b>SOS.</b> Slide or hold, then a countdown. One tap cancels. The countdown and the cancel were tried; the dialer step was not run.</sub></td>
 </tr>
 </table>
 
 ### The caregiver proposes, the cane user decides
 
+<p align="center">
+  <img src="02_docs/readme/app_care.webp" alt="Four app screens: the consent step, the Requests list, and the caregiver view with Places and Rules" width="100%">
+</p>
+
 <table>
 <tr>
-<td width="25%"><img src="02_docs/app/screens/ui4_onboard_consent.jpg" alt="Consent step: three sharing switches"><br><sub><b>Consent.</b> Asked during setup, before any sharing. The cane user decides.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_requests.jpg" alt="Requests: accept or decline what the caregiver suggests"><br><sub><b>Requests.</b> A place, a route or a rule from the caregiver waits here until it is accepted.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_care_places.jpg" alt="Caregiver view: places, one waiting to be accepted"><br><sub><b>Caregiver: Places.</b> A new place waits until the cane user accepts it.</sub></td>
-<td width="25%"><img src="02_docs/app/screens/ui4_care_rules.jpg" alt="Caregiver view: rules"><br><sub><b>Caregiver: Rules.</b> Comfort settings only. Safety alerts, sensors, SOS and switch-off can never be changed from here.</sub></td>
+<td width="25%" valign="top"><sub><b>Consent.</b> Asked during setup, before any sharing. The cane user decides.</sub></td>
+<td width="25%" valign="top"><sub><b>Requests.</b> A place, a route or a rule from the caregiver waits here until it is accepted.</sub></td>
+<td width="25%" valign="top"><sub><b>Caregiver: Places.</b> A new place waits until the cane user accepts it.</sub></td>
+<td width="25%" valign="top"><sub><b>Caregiver: Rules.</b> Comfort settings only. Safety alerts, sensors, SOS and switch-off can never be changed from here.</sub></td>
 </tr>
 </table>
 
-<sub>The last row, the landmark route and the SOS screen are from the first design pass of 25 December 2026. Following a second phone needs a server, which is planned.</sub>
+<sub>The caregiver row and the SOS screen are from the first design pass of 25 December 2026. Following a second phone needs a server, which is planned.</sub>
 
----
+<p align="center"><img src="02_docs/readme/sec_pages.webp" alt="Who made it, how to reach him, how to start." width="100%"></p>
+
+## About, Support, Contact and Guide
+
+The app has one page called **About and support**. It has five tabs: Account, About, Support, Contact and Guide. You reach it from the Me tab, from the help centre, and by tapping the VisionPath logo at the top of a screen. It was seen working in the release build on the test tablet on 25 December 2026.
+
+<p align="center">
+  <img src="02_docs/readme/app_pages.webp" alt="Four screens of the About and support page: About, About further down, Support and Guide" width="100%">
+</p>
+
+<table>
+<tr>
+<td width="25%" valign="top"><sub><b>About.</b> The app name, "Prototype, version 0.2.0", and who created and developed it.</sub></td>
+<td width="25%" valign="top"><sub><b>About, further down.</b> Where to find the developer: GitHub, Instagram, LinkedIn and Discord. Then the libraries the app is built with.</sub></td>
+<td width="25%" valign="top"><sub><b>Support.</b> Free ways to help: join the Discord, tell a friend, follow the developer. The donation row stays off until a donation page exists.</sub></td>
+<td width="25%" valign="top"><sub><b>Guide.</b> Five first steps, from pairing the cane to what the vibrations mean. Each card has a Listen button.</sub></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="02_docs/readme/app_feedback.webp" alt="Three app screens: the About and support rows on the Me tab, the Contact tab, and the feedback form" width="100%">
+</p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><sub><b>From the Me tab.</b> Four rows open the page: About, Support, Contact and Guide.</sub></td>
+<td width="33%" valign="top"><sub><b>Contact.</b> It starts with a warning: this is not for emergencies, use SOS or call 112. Then a feedback form, Discord, GitHub and LinkedIn. There is no e-mail address.</sub></td>
+<td width="33%" valign="top"><sub><b>Feedback form.</b> Choose Problem, Idea or Praise and write a message. "Send on GitHub" opens a filled-in issue on the public page. "Send on Discord" opens the share menu.</sub></td>
+</tr>
+</table>
+
+The fifth tab, **Account**, says plainly that there is no online account and that everything stays on the phone.
+
+<p align="center"><img src="02_docs/readme/sec_features.webp" alt="Each feature, and how far it is proven." width="100%"></p>
 
 ## What you get
 
-**The cane (built, prototype)**
-- Sensing at head, knee and ground level, and water at the tip, ten times a second.
-- A vibration language with a rhythm for each body level and a strength for each distance.
-- Normal and Street modes with automatic switching.
-- An echo trust filter, a false-alarm report with one gesture, and dead-sensor detection.
-- Tap gestures on one button, Find my cane, quiet mode, sleep by three taps.
-- An encrypted Bluetooth link with seven data channels. Only the version can be read without pairing.
+Each block says what the feature is, how it works, and why it matters to a person who walks with a cane or to a caregiver. The tag says how far it is proven, in the words of the report: **Built** ran on real hardware or passed its tests. **Coded, not verified** exists as code, but the real-world check is open. **Planned** does not exist yet. Nothing here was tested with blind or low-vision people.
 
-**VisionPath Link, the app (built, run on one Android tablet)**
-- Live readings from the cane, modes, quiet mode, Find my cane, battery chimes.
-- Navigate: where am I in words, save this spot, find a place by name, spoken walking steps, a map, and a hand-off to Google Maps.
-- SOS with a slide or a hold, a countdown and a one-tap cancel. It opens the phone's dialer; it does not call by itself.
-- Accessibility as the main setting, a help centre that reads aloud, notifications while the app is open, and Hindi on every screen.
-- An animated 3D model of the concept cane that works offline.
-- Light and dark themes, and a layout that follows the real window from 320 dp phones to tablets.
+### On the cane
 
-**The caregiver view (built on one phone)**
-- Today, Places, Rules and Settings. Every place, route and rule is a proposal until the cane user accepts it.
-- A "Last seen" card that shows a position only if the cane user's sharing choice allows it.
-- An activity log that both people can read.
+<table>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_sensing.webp" alt="Feature card: three levels, and water. The concept cane with three beams."></td>
+<td valign="top">
 
-**Backend and core library (built and tested, not in use)**
-- Roles, invite and approval, consent scopes, location, history, alerts and an audit log, with no outside dependencies.
-- The app does not call the backend yet. It has no real sign-in and is not online.
+**Three sensing levels, and water at the tip** · `Built`
 
-**Project website (built, not published)**
-- Plain HTML, CSS and JavaScript, with no trackers and no outside fonts. It has a "Try the cane" simulator that uses the firmware's real alert distances.
+*Three distance sensors look ahead at head and chest, at the knee and at the ground. Two screws at the tip feel water.*
 
-<p align="center">
-  <img src="02_docs/report/figures/img/web_home.jpg" alt="Home page of the project website with the 3D concept cane" width="86%">
-</p>
+Each sensor is read ten times a second. An ultrasonic sensor covers the head and chest, a second one with a waterproof probe covers the knee, and a laser sensor covers the ground ahead.
 
-<sub><b>The website.</b> It runs from the folder and is not on the internet. Its own 157 automated checks pass in a headless browser.</sub>
+A plain cane finds a signboard only when the forehead does. This is the warning VisionPath tries to give earlier. It does not detect drops such as steps down, kerbs and holes, and in simulation it never detected a thin branch at head height.
 
----
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_haptics.webp" alt="Feature card: a vibration language. Head three short pulses, knee two, ground one long, water a rattle."></td>
+<td valign="top">
+
+**A vibration language** · `Built`
+
+*One motor, four rhythms. The hand learns where the obstacle is without a word.*
+
+Three quick taps mean head or chest. Two thumps mean knee. One long thump means ground. A rattle every three seconds means water. The vibration gets stronger as the object comes closer, and a steady buzz under 30 cm means stop.
+
+Obstacles use vibration only, so the ears stay free for traffic. The speaker is kept for system tones. It does not speak.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_modes.webp" alt="Feature card: Normal and Street modes."></td>
+<td valign="top">
+
+**Normal and Street modes** · `Built`
+
+*Two alert modes, one for quiet places and one for crowds. The cane switches by itself.*
+
+Normal mode reports objects up to 130 cm at knee and ground level and 150 cm at head level. Street mode reports only what is close, announces an obstacle that stays once, then only ticks softly. Two taps on the button switch by hand.
+
+A cane that buzzes for every passer-by gets switched off. The mode rules pass 18 of 18 checks on the chip. In simulation Street mode cut alerts by 51 to 59 % at 0.5 to 2 people per square metre. At 4 people per square metre it gave no relief.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_alone.webp" alt="Feature card: the cane works alone. No phone needed, no internet, no account."></td>
+<td valign="top">
+
+**The cane works alone** · `Built`
+
+*The whole warning loop is inside the cane. The phone, the glasses and a caregiver are outside it.*
+
+The cane senses, decides and vibrates by itself. Sensing runs on one processor core, sound and Bluetooth on the other, so a long tone never delays a reading. A hint from outside may add a warning. It can never mute or delay the cane's own alerts.
+
+A flat phone battery, a lost signal or a closed app must not take a warning away from the person who is walking.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_guards.webp" alt="Feature card: safety guards. Echo trust filter, false-alarm report, dead-sensor detection."></td>
+<td valign="top">
+
+**Safety guards** · `Built`
+
+*Three guards keep alerts few and honest.*
+
+The **echo trust filter** needs two to five agreeing readings before it alerts, because one ultrasonic echo can be a ghost. The **false-alarm report** is one gesture, tap then hold: the cane mutes only the sensor that alerted most, for 10 minutes, then one hour, then until cleared. The last working sensor is never muted. **Dead-sensor detection** marks a sensor dead after about two seconds of silence, gives a fault cue, tells the phone and reminds every two minutes.
+
+A dead sensor must never look like a clear path. All 41 safety and mode checks on the chip pass.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_waiting.webp" alt="Feature card: waiting for a part. Sleep and wake on movement, battery gauge, fall alert and SOS from the cane."></td>
+<td valign="top">
+
+**Sleep, battery gauge, fall alert** · `Coded, not verified`
+
+*Features that are written and switched off, because each needs a part that is not on the cane yet.*
+
+Automatic sleep and wake on movement and the fall alert need a motion sensor. The battery gauge and the low-battery alerts need a voltage divider. SOS from the cane itself follows the fall alert.
+
+Until then the firmware reports a fixed 100 % battery and gives no low-battery alert. These count as design, not as results.
+
+</td>
+</tr>
+</table>
+
+### In the app
+
+<table>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_cane3d.webp" alt="Feature card: a living 3D cane, with a crop of the home screen and its Demo, not live tag."></td>
+<td valign="top">
+
+**A living 3D cane** · `Built`
+
+*The picture on the home screen is a 3D model of the concept cane. It never sits still, and it never pretends.*
+
+With no cane connected it runs a demo loop under a tag that says "Demo, not live", and the readouts stay empty. With a cane connected each beam takes the colour of its live reading, and the words beside it say the same, so the picture is never the only signal. The cane can be turned, folded and reset. It works without the internet. Both states were seen on the test tablet.
+
+A caregiver or a person with some sight sees at a glance which level is blocked. A screen reader skips the picture and reads one sentence in its place. The model shows the concept cane, not the prototype on the bench.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_health.webp" alt="Feature card: My cane, readings and sensor health, with a crop of the sensor health list."></td>
+<td valign="top">
+
+**My cane: readings and sensor health** · `Built`
+
+*One page for the connected cane: live readings, the alert mode, the controls, and the health of each sensor.*
+
+The controls are quiet mode, Find my cane, stop ringing and the battery by chimes. Under "Sensor health" each sensor is listed as Working or Off, and the page says that a sensor shown as off does not warn you.
+
+A walker should know when a level is not being watched. In the live session of 25 December the list showed the head and knee sensors as Off and the ground sensor as Working. The cause is not known yet.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_refresh.webp" alt="Feature card: pull to refresh with the logo, with a crop of the home screen and the words Release to refresh."></td>
+<td valign="top">
+
+**Pull to refresh with the logo** · `Built`
+
+*Pull a screen down and the VisionPath logo travels along a path until you let go.*
+
+On Home a pull checks for the cane again and reconnects a cane this phone already knows. This was seen on the test tablet: after one pull the app reconnected to the real cane and showed live readings.
+
+It is the gesture people already use to say "look again", and the wait shows the project's own mark.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_loading.webp" alt="Feature card: the logo as the only loading sign. Map, place search, directions and cane search."></td>
+<td valign="top">
+
+**The logo as the only loading sign** · `Built`
+
+*While the app waits, it shows the logo moving on a path. There is no stock spinner.*
+
+The map, a place search, directions and the search for the cane all use the same sign. Tapping the logo at the top of a screen opens the About page.
+
+One sign for "please wait" is easier to learn than four.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_navigate.webp" alt="Feature card: Navigate, with a crop of the walking steps screen."></td>
+<td valign="top">
+
+**Navigate** · `Built`, outdoor walk not verified
+
+*Where am I, find a place, walking steps, and a hand-off to Google Maps.*
+
+**Places have names, not numbers.** A position is shown and spoken as a place name, not as latitude and longitude. The name comes from the phone's own location service first, and from OpenStreetMap when that gives no answer. A saved place within 60 m is named first. On the test tablet it gave the name of the town.
+
+A place can be found by name, and "this spot" can be saved. Walking steps come one at a time, in large type and spoken, and a long walk is flagged. Any destination can be handed to the Google Maps app. The map library is bundled in the app. The position, the map, a search and routes of 13 and 20 steps were seen on the tablet. Nobody has walked a route outdoors with it yet.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_routes.webp" alt="Feature card: places and landmark routes, with a crop of a route screen: Home to bus stop, step 1 of 5."></td>
+<td valign="top">
+
+**Places and landmark routes** · `Built`
+
+*Saved places, and routes written as a short list of landmarks.*
+
+A route such as "Home to bus stop" is written once: leave the gate and turn right, walk to the chai stall, and so on. One large button moves to the next landmark. The screen says honestly that the app does not know where you are on this route yet.
+
+A walk that is taken every day can be kept in the walker's own words. It was tried with sample data.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_sos.webp" alt="Feature card: SOS, with a crop of the red countdown screen."></td>
+<td valign="top">
+
+**SOS** · `Built`, dialer step not run
+
+*A red bar in the same place on every screen of the cane user.*
+
+It needs a slide, or a press and hold, so a pocket cannot start it. Then it counts down for 5 or 10 seconds, and one tap cancels. At zero it opens the phone's dialer for the first contact, the caregiver or 112. It does not call by itself.
+
+A false alarm costs trust, so the cancel is the largest button on the screen. The countdown and the cancel were tried on the tablet. SOS from the cane itself is coded and not verified.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_access.webp" alt="Feature card: accessibility, with a crop of the accessibility settings."></td>
+<td valign="top">
+
+**Accessibility** · `Built`, TalkBack use not verified
+
+*Accessibility is the main setting of the app, not a hidden page.*
+
+Text size has five steps from 85 to 150 %, on top of the font size set in Android. Bold text, high contrast and reduce motion change every screen. The phone can buzz on each press and can speak changes aloud for people who do not use a screen reader. Every screen has Hindi text, and the help centre reads its answers aloud.
+
+On 11 screens all 164 controls give a label to a screen reader, and none is smaller than 48 dp. Not checked yet: using the app with TalkBack switched on, and the Hindi wording by a native reader.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_alerts.webp" alt="Feature card: alerts chosen by the user, with a crop of the My alerts list."></td>
+<td valign="top">
+
+**Alerts chosen by the user** · `Built`, lock screen `Planned`
+
+*A notification centre, and a list where each person chooses what they are told about.*
+
+The centre lists what happened: a sensor switched off, the cane disconnected, an arrival, a request from the caregiver. Under "My alerts" each person switches their own alerts on and off. A caregiver cannot change that list.
+
+Notifications appear while the app is open. Lock-screen notifications and alerts to a second phone are planned.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_devices.webp" alt="Feature card: Devices and Add a device, with a crop of the sheet What do you want to connect."></td>
+<td valign="top">
+
+**Devices and "Add a device"** · `Built`, glasses and watch `Planned`
+
+*One tab for the cane and everything that works with it, and one sheet that asks: what do you want to connect?*
+
+Three things work now: a VisionPath cane, headphones or a speaker through Android's Bluetooth settings, and a second cane, one at a time. Three are marked Planned and cannot be connected yet: a caregiver's phone, smart glasses and a smartwatch. The tab was seen on the test tablet with the real cane connected.
+
+With headphones paired, spoken steps and alerts play through them. The sheet never shows a planned device as if it worked.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_feedback.webp" alt="Feature card: the feedback form, with a crop of the Send feedback sheet."></td>
+<td valign="top">
+
+**Feedback form** · `Built`
+
+*A short form in the app: Problem, Idea or Praise, and a message.*
+
+"Send on GitHub" opens a filled-in issue on the public VisionPath page. It needs a GitHub account, and the issue is public. "Send on Discord" opens the share menu with your words. A switch adds one line with the app and Android version. Nothing else is collected: no location, no name, nothing from your profile.
+
+There is no e-mail address in the app. Nothing is sent until you press send in GitHub or Discord.
+
+</td>
+</tr>
+</table>
+
+### Between two people
+
+<table>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_consent.webp" alt="Feature card: the caregiver proposes, the cane user decides, with a crop of the Requests list."></td>
+<td valign="top">
+
+**The caregiver proposes, the cane user decides** · `Built` on one phone, two phones `Planned`
+
+*The person who holds the cane owns the data. A caregiver can suggest, never decide.*
+
+Consent is asked during setup: three switches, all off until the cane user turns them on. Every place, route and rule from the caregiver waits under Requests until it is accepted. Sharing has three levels, Off, Trips only and Always, and pausing never needs permission. A caregiver may change comfort settings only. Safety alerts, sensors, SOS and switch-off can never be changed from outside. Both people can read the activity log.
+
+Today both views live on one phone. The same rules are written and tested in the backend, which is not in use yet.
+
+</td>
+</tr>
+<tr>
+<td width="38%" valign="top"><img src="02_docs/readme/feat_privacy.webp" alt="Feature card: privacy by design, with a crop of the Me page and its Erase all app data button."></td>
+<td valign="top">
+
+**Privacy by design** · `Built`
+
+*No account, no VisionPath server, nothing sent in the background.*
+
+What you type stays on that phone and is left out of Android's cloud backup. "Erase all app data on this phone" deletes it. Location is read only while the app is open and only after you allowed it. The cane holds no personal data.
+
+Some things do leave the phone when you use the map, a search or directions. They are listed in [Privacy and security](#privacy-and-security).
+
+</td>
+</tr>
+</table>
+
+### Also in the project
+
+- **Bluetooth link** · `Built`. LE Secure Connections with bonding and seven data channels. Only the version can be read without pairing. A new phone can pair only inside a 30-second window opened by five taps on the cane.
+- **Themes and screen sizes** · `Built`. Light and dark themes, and a layout that follows the real window from 320 dp phones to tablets.
+- **Backend and core library** · `Built` and tested, not in use. Roles, invite and approval, consent scopes, location, history, alerts and an audit log, with no outside dependencies. The app does not call the backend yet. It has no real sign-in and is not online.
+- **Project website** · `Built`, not published. See [The website](#the-website).
+
+<p align="center"><img src="02_docs/readme/sec_website.webp" alt="A project site with a cane you can try." width="100%"></p>
+
+## The website
+
+The project has a website. It is plain HTML, CSS and JavaScript, with no trackers and no outside fonts. It runs from the folder and is not on the internet. Its own 157 automated checks pass in a headless browser.
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="02_docs/readme/web_home.jpg" alt="Website home page: A white cane that senses ahead, with the 3D concept cane and its beams"><br><sub><b>Home.</b> The 3D concept cane turns and shows its three beams. The note under it says the design is not built yet.</sub></td>
+<td width="50%" valign="top"><img src="02_docs/readme/web_try.jpg" alt="Website section Try the cane: sliders for head, knee and ground distance beside the 3D cane"><br><sub><b>Try the cane.</b> A simulator. Set a distance for each level and see which rhythm the hand would feel. It uses the firmware's real alert distances.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="02_docs/readme/web_how.jpg" alt="Website section How it works: three levels, three rhythms, with a Play button for each rhythm"><br><sub><b>How it works.</b> Each rhythm can be played, four times slower than the real one, so the eye can follow.</sub></td>
+<td width="50%" valign="top"><img src="02_docs/readme/web_app.jpg" alt="Website section about the phone app, with a row of app screens"><br><sub><b>The app.</b> The screens of VisionPath Link, in groups: cane user, accessibility and help, navigation and devices, caregiver.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="02_docs/readme/web_status.jpg" alt="Website section What works today, and what does not yet: 57 percent done, with tabs Built, Coded, Planned and Where it still fails"><br><sub><b>Honest status.</b> What is built, what is coded but not verified, what is planned, and where it still fails.</sub></td>
+<td width="50%" valign="top" align="center"><img src="02_docs/readme/web_mobile.jpg" alt="The website home page on a phone-width screen" width="46%"><br><sub><b>On a phone.</b> The same page at a width of 390 px.</sub></td>
+</tr>
+</table>
+
+<sub>Screenshots of the site running on the developer's computer, light theme. The site also has a dark theme and its own accessibility panel.</sub>
+
+<p align="center"><img src="02_docs/readme/sec_concept.webp" alt="The design for the next cane. Not built yet." width="100%"></p>
 
 ## The next cane: a concept
 
@@ -285,12 +681,12 @@ Today the electronics are loose modules clamped to a cane. This is the design th
 </p>
 
 <p align="center">
-  <img src="02_docs/readme/cane_concept_renders.jpg" alt="Three renders of the concept cane 3D model: open, folded, and open on a dark background" width="92%">
+  <img src="02_docs/readme/cane_concept_renders.webp" alt="Three renders of the concept cane 3D model: open, folded, and open on a dark background" width="92%">
 </p>
 
 <sub><b>Renders of the 3D model.</b> The same model can be turned in the app and on the website.</sub>
 
----
+<p align="center"><img src="02_docs/readme/sec_compare.webp" alt="Other canes, and where this one differs." width="100%"></p>
 
 ## How VisionPath compares
 
@@ -313,7 +709,7 @@ The table below comes from the product pages and articles listed in the progress
 
 Listed prices, as the sources gave them: SmartCane (IIT Delhi and Phoenix Medical Systems) about Rs 3,500 in 2021, Torchit Saarthi Rs 2,500 in 2019, WeWALK Smart Cane 2 £849 excluding VAT. The target for VisionPath's parts is under about Rs 3,000. That cost is not verified yet.
 
----
+<p align="center"><img src="02_docs/readme/sec_results.webp" alt="Chip tests, simulation, two live sessions." width="100%"></p>
 
 ## Test results
 
@@ -335,12 +731,12 @@ The real firmware ran unchanged on the real ESP32. A laptop program worked out w
 
 <table>
 <tr>
-<td width="50%"><img src="02_docs/readme/chart_lean.png" alt="Chart: stopping in time against cane lean"><br><sub><b>How the cane is held matters most.</b> At 15° from vertical the simulated cane stopped the walker in time in every run. At 30° it managed 60 %.</sub></td>
-<td width="50%"><img src="02_docs/readme/chart_crowd.png" alt="Chart: alerts per minute in a crowd, Normal against Street mode"><br><sub><b>Quieter in a crowd.</b> Street mode cut alerts by 51 to 59 % at 0.5 to 2 people per m². At 4 people per m² it gave no relief. Two walks per bar.</sub></td>
+<td width="50%"><img src="02_docs/readme/chart_lean.webp" alt="Chart: stopping in time against cane lean"><br><sub><b>How the cane is held matters most.</b> At 15° from vertical the simulated cane stopped the walker in time in every run. At 30° it managed 60 %.</sub></td>
+<td width="50%"><img src="02_docs/readme/chart_crowd.webp" alt="Chart: alerts per minute in a crowd, Normal against Street mode"><br><sub><b>Quieter in a crowd.</b> Street mode cut alerts by 51 to 59 % at 0.5 to 2 people per m². At 4 people per m² it gave no relief. Two walks per bar.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="02_docs/readme/chart_obstacles.png" alt="Chart: stopping in time by obstacle type"><br><sub><b>Strong on big objects, blind to a thin branch.</b> A tree branch at head height was never detected. Three walks per bar.</sub></td>
-<td width="50%"><img src="02_docs/readme/chart_compare.png" alt="Chart: the same walks with firmware v0.28.1 and v0.29.0"><br><sub><b>Two firmware versions.</b> Open circle: v0.28.1. Filled circle: v0.29.0.</sub></td>
+<td width="50%"><img src="02_docs/readme/chart_obstacles.webp" alt="Chart: stopping in time by obstacle type"><br><sub><b>Strong on big objects, blind to a thin branch.</b> A tree branch at head height was never detected. Three walks per bar.</sub></td>
+<td width="50%"><img src="02_docs/readme/chart_compare.webp" alt="Chart: the same walks with firmware v0.28.1 and v0.29.0"><br><sub><b>Two firmware versions.</b> Open circle: v0.28.1. Filled circle: v0.29.0.</sub></td>
 </tr>
 </table>
 
@@ -355,15 +751,17 @@ The real firmware ran unchanged on the real ESP32. A laptop program worked out w
 
 The hazard pole that appeared in each of the 30 crowd walks was still announced in every one. "Stops in time" means a person with a 0.7 s reaction time and gentle braking can stop 25 cm before contact. Small cells have two or three walks and are noisy. The method, its limits and the version comparison are written up in the project's evidence report.
 
-### One live test (fact, one session)
+### Two live sessions (fact, one cane, one tablet)
 
-On 25 December 2026 the real cane and the app on one Android tablet bonded over Bluetooth and exchanged live readings ten times a second. Find my cane and the battery chimes were heard. Bonding worked on the fifth attempt; the first four failed because the Android pairing prompt was not answered in time. The app reported both ultrasonic sensors as "sensor off" and the cause is not yet known.
+**First session.** On 25 December 2026 the real cane and the app on one Android tablet bonded over Bluetooth and exchanged live readings ten times a second. Find my cane and the battery chimes were heard. Bonding worked on the fifth attempt; the first four failed because the Android pairing prompt was not answered in time. The app reported both ultrasonic sensors as "sensor off" and the cause is not yet known.
 
----
+**Second session.** The same evening, at about 22:45, the rebuilt app in its release build reconnected to the bonded cane after one pull to refresh on the home screen, on the same tablet. It showed live readings: the ground sensor worked and read 28 cm, which the app showed as danger. The head and knee sensors again reported Off, and the cause is still not known. While a sensor is Off, the word "Clear" beside it does not mean a clear path.
+
+<p align="center"><img src="02_docs/readme/sec_tested.webp" alt="One cane, one tablet. And the known limits." width="100%"></p>
 
 ## Tested on
 
-- **The cane:** one prototype cane, in one session. The source holds firmware v0.29.0. Which build is on the cane is not verified, because the version number sent over Bluetooth still reads 0.28.0 for both builds.
+- **The cane:** one prototype cane, in two sessions on the same evening. In both, the head and knee sensors reported Off and the ground sensor worked. The source holds firmware v0.29.0. Which build is on the cane is not verified, because the version number sent over Bluetooth still reads 0.28.0 for both builds.
 - **The app:** one Redmi Pad Pro 5G with Android 16. The release build was installed and run on it. The home screen was also viewed at seven emulated screen sizes, from a 320 dp phone to a 690 dp foldable, and with the system font doubled.
 - **Accessibility tree:** read on 11 screens of the final build. All 164 controls expose a label to a screen reader, and no fully visible control is smaller than 48 dp.
 
@@ -378,10 +776,11 @@ Not tried yet: a real phone, phones of other brands, an iPhone, the app with Tal
 - **The new wiring is not bench-verified.** The head sensor is a 5 V part now run at 3.3 V, and its range at that voltage is not measured.
 - **No sunlight, rain, electromagnetic or drop tests.**
 - **Pairing has no PIN.** Anyone in range during the 30-second window could pair first. Pair in a place you trust.
+- **A start-up bug was found and fixed.** A first GPS fix at start-up could overwrite the saved profile with an empty one. It was found and fixed on 25 December 2026.
 
 The developer's own audit of 2 December 2026 concluded: not ready for blind users yet.
 
----
+<p align="center"><img src="02_docs/readme/sec_test_builds.webp" alt="Test builds are shared privately." width="100%"></p>
 
 ## Test builds
 
@@ -391,7 +790,7 @@ If you are an examiner, a mobility instructor or a possible partner and want to 
 
 > **Honest note.** The test build is signed with a test key, so it is for private testing only. It has run on one Android tablet. Without a cane the app opens, but it shows no readings.
 
----
+<p align="center"><img src="02_docs/readme/sec_source_code.webp" alt="The source code is not published." width="100%"></p>
 
 ## Source code
 
@@ -405,12 +804,12 @@ The source code is not published. The firmware, the app, the backend, the websit
 | Phone app | TypeScript, React Native, Expo | Type check passes; 64 of 64 navigation logic tests pass; no automated screen tests |
 | Test, simulation and document tools | Python | Used to produce the results on this page |
 
----
+<p align="center"><img src="02_docs/readme/sec_privacy.webp" alt="What stays on the phone, and what leaves it." width="100%"></p>
 
 ## Privacy and security
 
 - **No account and no VisionPath server.** What you type into the app stays on that phone. "Erase all app data on this phone" deletes it.
-- **What leaves the phone, and when.** Opening the map asks OpenStreetMap for map pictures and loads the Leaflet map library from unpkg.com. A page that shows where you are sends the position, to look up its name, to the phone's own location service (Google's on most Android phones) or, when that gives no answer, to OpenStreetMap. Search sends your words and a rough area to OpenStreetMap Nominatim. "Start directions" sends your position and the destination to a public OpenStreetMap routing server. A Google Maps button hands the destination to the Google Maps app.
+- **What leaves the phone, and when.** Opening the map asks OpenStreetMap for map pictures. The map library itself is bundled in the app. A page that shows where you are sends the position, to look up its name, to the phone's own location service (Google's on most Android phones) or, when that gives no answer, to OpenStreetMap. Search sends your words and a rough area to OpenStreetMap Nominatim. "Start directions" sends your position and the destination to a public OpenStreetMap routing server. A Google Maps button hands the destination to the Google Maps app.
 - **These map services are public community services** with no contract. They suit a prototype only.
 - **Nothing is sent in the background.** Location is read only while the app is open and only after you allowed it.
 - **The cane holds no personal data.**
@@ -419,12 +818,12 @@ This is a plain statement by the developer, not a reviewed legal policy.
 
 The developer reviewed the backend, the app and the website from the attacker's side on 25 December 2026. Four findings were rated High. Two are fixed with tests. Two are open: the backend has no real sign-in, so it must stay off the internet, and the release build is signed with a test key. This is a self-review, not an independent penetration test. To report a problem, contact the developer privately on [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) or [Discord](https://discord.gg/jEbw6UYEkN).
 
----
+<p align="center"><img src="02_docs/readme/sec_next.webp" alt="First prove it. Then harden it." width="100%"></p>
 
 ## What comes next
 
 <p align="center">
-  <img src="02_docs/readme/fig_roadmap.png" alt="Project roadmap in five phases: cane prototype and phone link done at prototype level; prove and harden next; caregiver and cloud, and smart glasses, later" width="92%">
+  <img src="02_docs/readme/fig_roadmap.webp" alt="Project roadmap in five phases: cane prototype and phone link done at prototype level; prove and harden next; caregiver and cloud, and smart glasses, later" width="92%">
 </p>
 
 1. Bench-check the new wiring and find why both ultrasonic sensors read "off".
@@ -439,7 +838,7 @@ The developer reviewed the backend, the app and the website from the attacker's 
 ### FAQ
 
 <details><summary><b>Can I buy VisionPath?</b></summary>No. VisionPath is a student prototype. It is not a product and not a medical device.</details>
-<details><summary><b>Has it been tested with blind people?</b></summary>No. So far there are bench tests, tests on the chip, computer simulation and one live test with a single device. Trials with people are planned in stages, with an orientation and mobility instructor, after approval.</details>
+<details><summary><b>Has it been tested with blind people?</b></summary>No. So far there are bench tests, tests on the chip, computer simulation and two live sessions with one cane and one tablet. Trials with people are planned in stages, with an orientation and mobility instructor, after approval.</details>
 <details><summary><b>Does it replace a white cane?</b></summary>No. It is an add-on for a white cane. It supports a white cane and mobility training and never replaces them.</details>
 <details><summary><b>Does the cane need a phone?</b></summary>No. The cane senses, decides and vibrates by itself. It needs no phone, no internet and no account. The phone app adds comfort. It can never mute an alert.</details>
 <details><summary><b>What is Street mode?</b></summary>Street mode is for crowds. It reports only what is close. It announces an obstacle that stays once, and then only ticks softly. The cane switches between Normal and Street by itself. Two taps on the button switch by hand.</details>
@@ -448,7 +847,7 @@ The developer reviewed the backend, the app and the website from the attacker's 
 <details><summary><b>Is VisionPath open source?</b></summary>No. All rights are reserved. You may read this page to learn about the project. Copying, building or reuse needs written permission. See <a href="#credits-and-licence">Credits and licence</a>.</details>
 <details><summary><b>Where is the source code?</b></summary>In a private repository. This page is the public showcase. Examiners and partners can ask the developer for access.</details>
 
----
+<p align="center"><img src="02_docs/readme/sec_documents.webp" alt="The full story is in the report." width="100%"></p>
 
 ## Documents
 
@@ -464,49 +863,18 @@ These documents are in the private repository. They are shared on request.
 | Full audit | The developer's audit of 2 December 2026 |
 | Changelog | Every firmware version |
 
----
+<p align="center"><img src="02_docs/readme/sec_community.webp" alt="Questions, feedback and advice." width="100%"></p>
 
 ## Community and contact
 
 - **Discord:** the Dynamic Mack community, [discord.gg/jEbw6UYEkN](https://discord.gg/jEbw6UYEkN). Questions, ideas and news about the project.
+- **Feedback, problems and ideas:** [open an issue](https://github.com/mayank-sarathe/VisionPath-Showcase/issues/new/choose) on this page, or write in the Discord. The feedback form inside the app opens the same issue form. There is no e-mail address for the project. Issues are public, so please leave out private details.
 - **Research, pilots and partnerships:** message the developer on [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) or on Discord. If you teach orientation and mobility, or work with blind and low-vision people, your advice is very welcome.
 - **Safety and security reports:** contact the developer privately, on LinkedIn or by a direct message on Discord. Please do not post the details in public.
 - **Contributing:** VisionPath does not accept outside code.
-- **Developer:** see [About the developer](#about-the-developer).
+- **Support and developer:** see [Support VisionPath](#support-visionpath) and [About the developer](#about-the-developer).
 
----
-
-## Support VisionPath
-
-VisionPath is built by **one person**, as a student project. If you think a cane like this should exist, here is how you can help:
-
-- **Star this page** on [GitHub](https://github.com/mayank-sarathe/VisionPath-Showcase) and follow the [developer](https://github.com/mayank-sarathe). It is the simplest way for others to find it.
-- **Join the Dynamic Mack Discord** and say hello: [discord.gg/jEbw6UYEkN](https://discord.gg/jEbw6UYEkN).
-- **Tell someone who should know.** A mobility instructor, a teacher at a school for the blind, an eye hospital, an NGO. Their advice shapes the trials.
-- **Share what does not work.** If you are blind or have low vision, or care for someone who is, tell the developer what a cane like this must never get wrong.
-- **Follow** [Instagram](https://www.instagram.com/dynamic_mack) and [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) for progress.
-- **Donate.** Donations are always optional and never unlock anything. **A donation page is being set up. When it is live it will appear here, as a badge at the top of this page, and inside the app.**
-
-<!-- DONATE: when a donation page exists, add its badge next to SUPPORT at the top, replace the "Donate" bullet above with the link, and add the same link to the Support page inside VisionPath Link. -->
-
-## About the developer
-
-<table>
-<tr>
-<td width="110" valign="top"><img src="02_docs/author.jpg" width="96" height="96" alt="Mayank Sarathe"></td>
-<td valign="top">
-
-### Made by [**Mayank Sarathe**](https://github.com/mayank-sarathe) · *Dynamic_Mack*
-
-VisionPath is designed, written, built and tested by **Mayank Sarathe**: the firmware, the test tools, the hardware, the app, the backend, the website and the documents. He is an MCA student in the joint programme of IIT Patna and IIIT Ranchi. He also makes [MackDex](https://github.com/mayank-sarathe/MackDex) and [Mack Web Browser](https://github.com/mayank-sarathe/Mack-Web-Browser).
-
-[GitHub](https://github.com/mayank-sarathe) · [Instagram @dynamic_mack](https://www.instagram.com/dynamic_mack) · [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) · [Discord](https://discord.gg/jEbw6UYEkN)
-
-</td>
-</tr>
-</table>
-
-If you write about VisionPath in a video, a post or a paper, a mention of **Mayank Sarathe (Dynamic_Mack)** is the credit that helps most.
+<p align="center"><img src="02_docs/readme/sec_credits.webp" alt="All rights reserved. Not open source." width="100%"></p>
 
 ## Credits and licence
 
@@ -516,7 +884,6 @@ VisionPath is created by **Mayank Sarathe (Dynamic_Mack)**, the sole creator, de
 > It is **not** open source. **No licence is granted** to copy, modify, build, sell, redistribute, or use the code, designs, documents, data or
 > sounds for any purpose, personal or commercial, without written permission. See [LICENSE](LICENSE). Permission requests: through [GitHub](https://github.com/mayank-sarathe) or [LinkedIn](https://www.linkedin.com/in/mayank-sarathe).
 
-- **Industry supervisor:** Jatin Mukesh Babariya, Director and CTO, Shreeji i-Tech. Supervision and guidance only. He wrote no code and holds no rights in the work.
 - **Project context:** MCA Semester III Minor Project (Project-I / MCA20-381), joint MCA programme of IIT Patna and IIIT Ranchi, academic year 2026-27. The institutes are named as the project's context. No endorsement is implied.
 
 VisionPath builds on:
