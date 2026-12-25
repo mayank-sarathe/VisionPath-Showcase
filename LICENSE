@@ -1,0 +1,50 @@
+VisionPath - PROPRIETARY NOTICE AND LICENCE TERMS
+
+Copyright (c) 2026 Mayank Sarathe. ALL RIGHTS RESERVED.
+
+1. Ownership
+   All firmware, software, mobile apps, backend code, tools, hardware designs,
+   circuit diagrams, wiring and build guides, test data, research data, sounds,
+   documents, images and names ("VisionPath", "VisionPath Link") in this
+   repository and in the private VisionPath source repository (the "Work")
+   are the sole property of Mayank Sarathe.
+
+2. No licence is granted
+   This repository may be visible to the public. Visible does NOT mean open
+   source and does NOT mean free to use. No licence is granted, expressly or by
+   implication, to anyone. Without the written permission of the copyright
+   holder you may NOT:
+     - copy, reproduce, or re-publish the Work or any part of it;
+     - modify the Work or make derivative works;
+     - build, flash, manufacture, sell, rent, or give away devices or
+       software based on the Work;
+     - use the Work for any commercial purpose;
+     - use the Work to train, fine-tune, or evaluate machine-learning models;
+     - use the VisionPath name, logo, or sound designs.
+   Reading the repository to learn about the project is allowed.
+
+3. Platform terms
+   If this repository is hosted on a public platform, the platform's own terms
+   (for example, the right to view and fork inside that platform) apply only
+   as far as those terms require. They give no right to use the Work outside
+   that platform.
+
+4. Safety
+   VisionPath is a prototype assistive device. It is not a medical device and
+   it must never replace a long cane or orientation-and-mobility training.
+   The Work is provided "AS IS", without warranty of any kind. The author is
+   not liable for any injury, loss, or damage arising from its use.
+
+5. Third-party components
+   Third-party components keep their own licences: NimBLE-Arduino (Apache-2.0),
+   VL53L0X library by Pololu (MIT-style), Arduino-ESP32 (LGPL-2.1). They are
+   not covered by this notice. See NOTICE.md.
+
+6. Permission requests
+   To ask for permission (research, pilot, partnership, commercial use), contact
+   the copyright holder through GitHub (https://github.com/mayank-sarathe)
+   or LinkedIn (https://www.linkedin.com/in/mayank-sarathe).
+
+Academic context: MCA Minor Project, IIT Patna and IIIT Ranchi. The academic
+submission does not transfer or share ownership. The industry supervisor
+(Jatin Mukesh Babariya, Shreeji i-Tech) holds no rights in the Work.
