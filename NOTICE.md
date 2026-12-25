@@ -51,6 +51,7 @@ The libraries are not stored in this repository. They are installed from their o
 |---|---|---|---|
 | [three.js](https://threejs.org) and its `OrbitControls` | r160 | The 3D model of the concept cane: `02_docs/cane_design/vendor`, `web/vendor`, and inlined in the app | MIT, Copyright (c) 2010-2023 three.js authors. |
 | [Leaflet](https://leafletjs.com) | 1.9.4 | The map in the app's Navigate tab. It is bundled in the app | BSD-2-Clause, Copyright (c) Volodymyr Agafonkin and contributors |
+| [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) | commit `0943055d` | The walking person in the app's opening animation: one avatar and one walk animation, used only to render the frames (`app/mobile/tools/vendor/splash_character`, raw files not in the repository). The app ships the rendered pictures, not the model | MIT, Copyright (c) 2020 Microsoft Corporation |
 
 ## 5. Map data and online services
 

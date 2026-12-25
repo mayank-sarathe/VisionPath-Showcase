@@ -224,7 +224,7 @@ The names in the screenshots (Ravi Sharma, Meera Sharma) are made-up sample data
   <img src="02_docs/app/VisionPath_Link_splash_storyboard.jpg" alt="Storyboard of the opening animation of VisionPath Link" width="100%">
 </p>
 
-<sub><b>Opening animation.</b> Key moments of the opening, from first picture to last. It is still being reworked. A tap skips it. Reduce motion and screen readers get a short still version.</sub>
+<sub><b>Opening animation.</b> Key moments, recorded on the test tablet: the wordmark with the logo as its V, the logo turning into an arrow that lies down on a path, and a person with a white cane walking over it and away. The walker is a 3D character with a recorded walk, rendered to frames. A tap skips it. Reduce motion and screen readers get a short still version.</sub>
 
 ### The cane user
 
@@ -755,7 +755,7 @@ The hazard pole that appeared in each of the 30 crowd walks was still announced 
 
 **First session.** On 25 December 2026 the real cane and the app on one Android tablet bonded over Bluetooth and exchanged live readings ten times a second. Find my cane and the battery chimes were heard. Bonding worked on the fifth attempt; the first four failed because the Android pairing prompt was not answered in time. The app reported both ultrasonic sensors as "sensor off" and the cause is not yet known.
 
-**Second session.** The same evening, at about 22:45, the rebuilt app in its release build reconnected to the bonded cane after one pull to refresh on the home screen, on the same tablet. It showed live readings: the ground sensor worked and read 28 cm, which the app showed as danger. The head and knee sensors again reported Off, and the cause is still not known. While a sensor is Off, the word "Clear" beside it does not mean a clear path.
+**Second session.** The same evening, at about 22:45, the rebuilt app in its release build reconnected to the bonded cane after one pull to refresh on the home screen, on the same tablet. It showed live readings: the ground sensor worked and read 28 cm, which the app showed as danger. The head and knee sensors again reported Off, and the cause is still not known. In that session the app first showed the two silent sensors as "Clear"; it now shows and speaks them as "Off", because a sensor that is off cannot warn.
 
 <p align="center"><img src="02_docs/readme/sec_tested.webp" alt="One cane, one tablet. And the known limits." width="100%"></p>
 
