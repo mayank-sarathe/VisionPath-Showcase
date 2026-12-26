@@ -11,14 +11,13 @@ body:
         **This is not for emergencies.** In an emergency use SOS in the app or call 112.
 
         Issues are public. Please do not write private details such as a phone number, an address or where you live.
-  - type: dropdown
+  # A text box, not a list: GitHub fills a text box from the app's link, but leaves a list empty.
+  - type: input
     id: kind
     attributes:
       label: What kind of feedback is this?
-      options:
-        - Problem
-        - Idea
-        - Praise
+      description: Problem, Idea or Praise. The app fills this in for you.
+      placeholder: Problem, Idea or Praise
     validations:
       required: true
   - type: textarea
