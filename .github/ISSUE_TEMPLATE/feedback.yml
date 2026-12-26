@@ -33,6 +33,6 @@ body:
     attributes:
       label: App and Android version
       description: Optional. You find the app version on the About tab of the app.
-      placeholder: VisionPath Link 0.2.0, Android 16
+      placeholder: VisionPath Link 0.3.0, Android 16
     validations:
       required: false

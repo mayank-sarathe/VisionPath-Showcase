@@ -74,7 +74,7 @@ VisionPath is built by **one person**, as a student project. If you think a cane
 <table>
 <tr>
 <td width="24%" valign="top"><img src="02_docs/app/screens/ui7_support.jpg" alt="The Support tab of the app: Support VisionPath, join the Discord community, tell a friend"><br><sub><b>Support.</b> The same list lives inside the app: join the Discord, tell a friend, follow the developer.</sub></td>
-<td width="24%" valign="top"><img src="02_docs/app/screens/ui7_about.jpg" alt="The About tab of the app: VisionPath Link, prototype version 0.2.0, created and developed by Mayank Sarathe"><br><sub><b>About.</b> Who made VisionPath, the version, and where to find the developer.</sub></td>
+<td width="24%" valign="top"><img src="02_docs/app/screens/ui7_about.jpg" alt="The About tab of the app: VisionPath Link, prototype version 0.3.0, created and developed by Mayank Sarathe"><br><sub><b>About.</b> Who made VisionPath, the version, and where to find the developer.</sub></td>
 <td valign="top">
 
 - **Star this page** on [GitHub](https://github.com/mayank-sarathe/VisionPath-Showcase) and follow the [developer](https://github.com/mayank-sarathe). It is the simplest way for others to find it.
@@ -129,7 +129,7 @@ VisionPath is an MCA Semester III project in the joint programme of IIT Patna an
 | Number | What it is | Kind of evidence |
 |---|---|---|
 | 41 of 41 | on-chip safety and mode checks pass | Fact, real chip |
-| 116 of 116 | software tests pass (core 22, backend 30, navigation logic 64) | Fact |
+| 148 of 148 | software tests pass (core 22, backend 30, navigation logic 96) | Fact |
 | 253 | simulated walks for each of two firmware versions | Simulation |
 | 10 per second | live readings from the real cane over an encrypted link, 25 December 2026 | Fact, first live session |
 | 2 | live sessions with the real cane, both on 25 December 2026, same cane and same tablet | Fact |
@@ -266,7 +266,7 @@ The names in the screenshots (Ravi Sharma, Meera Sharma) are made-up sample data
 <tr>
 <td width="25%" valign="top"><sub><b>Navigate.</b> Find a place by name or pick a saved one. The screen says what leaves the phone.</sub></td>
 <td width="25%" valign="top"><sub><b>A destination.</b> Walk here with spoken steps, hand it to Google Maps, or save it as a place. The name and address are covered.</sub></td>
-<td width="25%" valign="top"><sub><b>Walking steps.</b> One step at a time, in large type and spoken. A long walk is flagged. Walking a route outdoors is not verified.</sub></td>
+<td width="25%" valign="top"><sub><b>Walking steps.</b> One step at a time, in large type and spoken. A long walk is flagged. A walk was simulated with a test GPS position; walking outdoors is not verified.</sub></td>
 <td width="25%" valign="top"><sub><b>Devices.</b> The connected cane with its firmware number, an "Add a device" button, and the list of my devices.</sub></td>
 </tr>
 </table>
@@ -330,7 +330,7 @@ The app has one page called **About and support**. It has five tabs: Account, Ab
 
 <table>
 <tr>
-<td width="25%" valign="top"><sub><b>About.</b> The app name, "Prototype, version 0.2.0", and who created and developed it.</sub></td>
+<td width="25%" valign="top"><sub><b>About.</b> The app name, "Prototype, version 0.3.0", and who created and developed it.</sub></td>
 <td width="25%" valign="top"><sub><b>About, further down.</b> Where to find the developer: GitHub, Instagram, LinkedIn and Discord. Then the libraries the app is built with.</sub></td>
 <td width="25%" valign="top"><sub><b>Support.</b> Free ways to help: join the Discord, tell a friend, follow the developer. The donation row stays off until a donation page exists.</sub></td>
 <td width="25%" valign="top"><sub><b>Guide.</b> Five first steps, from pairing the cane to what the vibrations mean. Each card has a Listen button.</sub></td>
@@ -509,11 +509,11 @@ One sign for "please wait" is easier to learn than four.
 <td width="38%" valign="top"><img src="02_docs/readme/feat_navigate.webp" alt="Feature card: Navigate, with a crop of the walking steps screen."></td>
 <td valign="top">
 
-**Navigate** · `Built`, outdoor walk not verified
+**Navigate** · `Built`, walk simulated, outdoor walk not verified
 
 *Where am I, find a place, walking steps, and a hand-off to Google Maps.*
 
-**Places have names, not numbers.** A position is shown and spoken as a place name, not as latitude and longitude. The name comes from the phone's own location service first, and from OpenStreetMap when that gives no answer. A saved place within 60 m is named first. On the test tablet it gave the name of the town.
+**Places have names, not numbers.** A position is shown and spoken as a place name, not as latitude and longitude. The name comes from the phone's own location service first, and from OpenStreetMap too when the phone knows no road. A saved place within 60 m is named first. At a test position in New Delhi it gave the road and the landmark; at the tablet's real position it gives the neighbourhood and the town, because the map data has no road name there.
 
 A place can be found by name, and "this spot" can be saved. Walking steps come one at a time, in large type and spoken, and a long walk is flagged. Any destination can be handed to the Google Maps app. The map library is bundled in the app. The position, the map, a search and routes of 13 and 20 steps were seen on the tablet. Nobody has walked a route outdoors with it yet.
 
@@ -551,7 +551,7 @@ A false alarm costs trust, so the cancel is the largest button on the screen. Th
 <td width="38%" valign="top"><img src="02_docs/readme/feat_access.webp" alt="Feature card: accessibility, with a crop of the accessibility settings."></td>
 <td valign="top">
 
-**Accessibility** · `Built`, TalkBack use not verified
+**Accessibility** · `Built`, heard with TalkBack and a keyboard, finger gestures not verified
 
 *Accessibility is the main setting of the app, not a hidden page.*
 
@@ -762,10 +762,17 @@ The hazard pole that appeared in each of the 30 crowd walks was still announced 
 ## Tested on
 
 - **The cane:** one prototype cane, in two sessions on the same evening. In both, the head and knee sensors reported Off and the ground sensor worked. The source holds firmware v0.29.0. Which build is on the cane is not verified, because the version number sent over Bluetooth still reads 0.28.0 for both builds.
-- **The app:** one Redmi Pad Pro 5G with Android 16. The release build was installed and run on it. The home screen was also viewed at seven emulated screen sizes, from a 320 dp phone to a 690 dp foldable, and with the system font doubled.
+- **The app:** one Redmi Pad Pro 5G with Android 16. The release build (now 0.3.0) was installed and run on it. The home screen was also viewed at seven emulated screen sizes, from a 320 dp phone to a 690 dp foldable, and with the system font doubled.
 - **Accessibility tree:** read on 11 screens of the final build. All 164 controls expose a label to a screen reader, and no fully visible control is smaller than 48 dp.
 
-Not tried yet: a real phone, phones of other brands, an iPhone, the app with TalkBack switched on, the Hindi wording by a native reader, walking a route outdoors, and any use by blind people.
+- **TalkBack (26 December 2026):** with TalkBack switched on, the home screen and the Navigate screen were walked through with a keyboard, 24 stops each. TalkBack spoke every stop in reading order with its name and its kind. A picture of every sentence it spoke is kept as evidence.
+- **Other Android versions:** the same release file ran on Google's Android emulator as a phone with Android 8.0, 11 and 14: the sample data and the six main screens, with no crash. An emulator is not a real phone of another brand.
+- **A simulated walk:** a test GPS position was moved along a real 930 m walking route. The steps moved on by themselves, the off-route warning and "New route from here" worked, and the arrival was announced. This is a simulation, not a walk outdoors.
+- **Feedback:** the form built the pre-filled GitHub issue link with the right fields and opened GitHub, which asked for a sign-in. No issue was sent.
+
+Three faults were found by these checks and fixed: a keyboard-focus trap around the 3D cane and the map, an off-route warning that one rough GPS reading could erase, and a place name that said the town twice.
+
+Not tried yet: a real phone, real phones of other brands, an iPhone, TalkBack with finger gestures and by a person who relies on it, the Hindi wording by a native reader, walking a route outdoors, the last step of sending feedback, and any use by blind people.
 
 ### Known limits
 
@@ -784,7 +791,7 @@ The developer's own audit of 2 December 2026 concluded: not ready for blind user
 
 ## Test builds
 
-There is one test build of the app so far: **VisionPath Link 0.2.0** for Android. During the prototype phase test builds are shared privately. They are not published here.
+The newest test build of the app is **VisionPath Link 0.3.0** for Android. During the prototype phase test builds are shared privately. They are not published here.
 
 If you are an examiner, a mobility instructor or a possible partner and want to try it, ask on [Discord](https://discord.gg/jEbw6UYEkN) or [LinkedIn](https://www.linkedin.com/in/mayank-sarathe).
 
@@ -801,7 +808,7 @@ The source code is not published. The firmware, the app, the backend, the websit
 | Cane firmware | C++ for Arduino on ESP32, 4,486 lines | 41 on-chip checks pass |
 | Core library | TypeScript | 22 of 22 pass |
 | Backend | TypeScript on Node 24, no outside dependencies | 30 of 30 pass |
-| Phone app | TypeScript, React Native, Expo | Type check passes; 64 of 64 navigation logic tests pass; no automated screen tests |
+| Phone app | TypeScript, React Native, Expo | Type check passes; 96 of 96 navigation logic tests pass; no automated screen tests |
 | Test, simulation and document tools | Python | Used to produce the results on this page |
 
 <p align="center"><img src="02_docs/readme/sec_privacy.webp" alt="What stays on the phone, and what leaves it." width="100%"></p>
