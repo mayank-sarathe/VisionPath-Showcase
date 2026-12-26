@@ -14,7 +14,7 @@
   <a href="https://www.instagram.com/dynamic_mack"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=INSTAGRAM&message=FOLLOW&color=E4405F&logo=instagram&logoColor=white" alt="Follow on Instagram"></a>
   <a href="https://www.linkedin.com/in/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=LINKEDIN&message=FOLLOW&color=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="Follow on LinkedIn"></a>
   <a href="#support-visionpath"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SUPPORT&message=VISIONPATH&color=FF3B30&logo=githubsponsors&logoColor=white" alt="Support VisionPath"></a>
-  <!-- DONATE: when a donation page exists, add its badge here, next to SUPPORT. See the second DONATE comment in "Support VisionPath". -->
+  <a href="https://github.com/sponsors/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SPONSOR&message=ON+GITHUB&color=EA4AAA&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
 </p>
 
 <p align="center">
@@ -82,13 +82,12 @@ VisionPath is built by **one person**, as a student project. If you think a cane
 - **Tell someone who should know.** A mobility instructor, a teacher at a school for the blind, an eye hospital, an NGO. Their advice shapes the trials.
 - **Share what does not work.** If you are blind or have low vision, or care for someone who is, tell the developer what a cane like this must never get wrong.
 - **Follow** [Instagram](https://www.instagram.com/dynamic_mack) and [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) for progress.
-- **Donate.** Donations are always optional and never unlock anything. **A donation page is being set up. When it is live it will appear here, as a badge at the top of this page, and inside the app.**
+- **Donate.** [Sponsor me on GitHub](https://github.com/sponsors/mayank-sarathe), once or monthly. It is always optional and never unlocks anything. The button inside the VisionPath app will follow in a later build.
 
 </td>
 </tr>
 </table>
 
-<!-- DONATE: when a donation page exists, add its badge next to SUPPORT at the top, replace the "Donate" bullet above with the link, and add the same link to the Support page inside VisionPath Link. -->
 
 <p align="center"><img src="02_docs/readme/sec_about.webp" alt="Who made VisionPath." width="100%"></p>
 
@@ -332,7 +331,7 @@ The app has one page called **About and support**. It has five tabs: Account, Ab
 <tr>
 <td width="25%" valign="top"><sub><b>About.</b> The app name, "Prototype, version 0.3.0", and who created and developed it.</sub></td>
 <td width="25%" valign="top"><sub><b>About, further down.</b> Where to find the developer: GitHub, Instagram, LinkedIn and Discord. Then the libraries the app is built with.</sub></td>
-<td width="25%" valign="top"><sub><b>Support.</b> Free ways to help: join the Discord, tell a friend, follow the developer. The donation row stays off until a donation page exists.</sub></td>
+<td width="25%" valign="top"><sub><b>Support.</b> Free ways to help: join the Discord, tell a friend, follow the developer. The app's donation row switches on in a later build.</sub></td>
 <td width="25%" valign="top"><sub><b>Guide.</b> Five first steps, from pairing the cane to what the vibrations mean. Each card has a Listen button.</sub></td>
 </tr>
 </table>
@@ -772,7 +771,7 @@ The hazard pole that appeared in each of the 30 crowd walks was still announced 
 
 Three faults were found by these checks and fixed: a keyboard-focus trap around the 3D cane and the map, an off-route warning that one rough GPS reading could erase, and a place name that said the town twice.
 
-Not tried yet: a real phone, real phones of other brands, an iPhone, TalkBack with finger gestures and by a person who relies on it, the Hindi wording by a native reader, walking a route outdoors, the last step of sending feedback, and any use by blind people.
+Not tried yet: a real phone, real phones of other brands, an iPhone, TalkBack with finger gestures and by a person who relies on it, the Hindi wording by a native reader, walking a route outdoors, and any use by blind people.
 
 ### Known limits
 
