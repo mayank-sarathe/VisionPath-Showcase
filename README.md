@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=GITHUB&message=FOLLOW&color=24292f&logo=github&logoColor=white" alt="Mayank Sarathe on GitHub"></a>
-  <a href="https://discord.gg/jEbw6UYEkN"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=DISCORD&message=JOIN&color=5865F2&logo=discord&logoColor=white" alt="Join the Dynamic Mack Discord"></a>
+  <a href="https://discord.gg/8YBNjNqHh2"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=DISCORD&message=JOIN&color=5865F2&logo=discord&logoColor=white" alt="Join the Dynamic Mack Discord"></a>
   <a href="https://www.instagram.com/dynamic_mack"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=INSTAGRAM&message=FOLLOW&color=E4405F&logo=instagram&logoColor=white" alt="Follow on Instagram"></a>
   <a href="https://www.linkedin.com/in/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=LINKEDIN&message=FOLLOW&color=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="Follow on LinkedIn"></a>
   <a href="#support-visionpath"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SUPPORT&message=VISIONPATH&color=FF3B30&logo=githubsponsors&logoColor=white" alt="Support VisionPath"></a>
@@ -79,7 +79,7 @@ VisionPath is built by **one person**, as a student project. If you think a cane
 <td valign="top">
 
 - **Star this page** on [GitHub](https://github.com/mayank-sarathe/VisionPath-Showcase) and follow the [developer](https://github.com/mayank-sarathe). It is the simplest way for others to find it.
-- **Join the Dynamic Mack Discord** and say hello: [discord.gg/jEbw6UYEkN](https://discord.gg/jEbw6UYEkN).
+- **Join the Dynamic Mack Discord** and say hello: [discord.gg/8YBNjNqHh2](https://discord.gg/8YBNjNqHh2).
 - **Tell someone who should know.** A mobility instructor, a teacher at a school for the blind, an eye hospital, an NGO. Their advice shapes the trials.
 - **Share what does not work.** If you are blind or have low vision, or care for someone who is, tell the developer what a cane like this must never get wrong.
 - **Follow** [Instagram](https://www.instagram.com/dynamic_mack) and [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) for progress.
@@ -103,7 +103,7 @@ VisionPath is built by **one person**, as a student project. If you think a cane
 
 VisionPath is designed, written, built and tested by **Mayank Sarathe**: the firmware, the test tools, the hardware, the app, the backend, the website and the documents. He is an MCA student in the joint programme of IIT Patna and IIIT Ranchi. He also makes [MackDex](https://github.com/mayank-sarathe/MackDex) and [Mack Web Browser](https://github.com/mayank-sarathe/Mack-Web-Browser).
 
-[GitHub](https://github.com/mayank-sarathe) · [Instagram @dynamic_mack](https://www.instagram.com/dynamic_mack) · [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) · [Discord](https://discord.gg/jEbw6UYEkN)
+[GitHub](https://github.com/mayank-sarathe) · [Instagram @dynamic_mack](https://www.instagram.com/dynamic_mack) · [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) · [Discord](https://discord.gg/8YBNjNqHh2)
 
 </td>
 </tr>
@@ -793,7 +793,7 @@ The developer's own audit of 2 December 2026 concluded: not ready for blind user
 
 The newest test build of the app is **VisionPath Link 0.3.0** for Android. During the prototype phase test builds are shared privately. They are not published here.
 
-If you are an examiner, a mobility instructor or a possible partner and want to try it, ask on [Discord](https://discord.gg/jEbw6UYEkN) or [LinkedIn](https://www.linkedin.com/in/mayank-sarathe).
+If you are an examiner, a mobility instructor or a possible partner and want to try it, ask on [Discord](https://discord.gg/8YBNjNqHh2) or [LinkedIn](https://www.linkedin.com/in/mayank-sarathe).
 
 > **Honest note.** The test build is signed with a test key, so it is for private testing only. It has run on one Android tablet. Without a cane the app opens, but it shows no readings.
 
@@ -823,7 +823,7 @@ The source code is not published. The firmware, the app, the backend, the websit
 
 This is a plain statement by the developer, not a reviewed legal policy.
 
-The developer reviewed the backend, the app and the website from the attacker's side on 25 December 2026. Four findings were rated High. Two are fixed with tests. Two are open: the backend has no real sign-in, so it must stay off the internet, and the release build is signed with a test key. This is a self-review, not an independent penetration test. To report a problem, contact the developer privately on [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) or [Discord](https://discord.gg/jEbw6UYEkN).
+The developer reviewed the backend, the app and the website from the attacker's side on 25 December 2026. Four findings were rated High. Two are fixed with tests. Two are open: the backend has no real sign-in, so it must stay off the internet, and the release build is signed with a test key. This is a self-review, not an independent penetration test. To report a problem, contact the developer privately on [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) or [Discord](https://discord.gg/8YBNjNqHh2).
 
 <p align="center"><img src="02_docs/readme/sec_next.webp" alt="First prove it. Then harden it." width="100%"></p>
 
@@ -874,7 +874,7 @@ These documents are in the private repository. They are shared on request.
 
 ## Community and contact
 
-- **Discord:** the Dynamic Mack community, [discord.gg/jEbw6UYEkN](https://discord.gg/jEbw6UYEkN). Questions, ideas and news about the project.
+- **Discord:** the Dynamic Mack community, [discord.gg/8YBNjNqHh2](https://discord.gg/8YBNjNqHh2). Questions, ideas and news about the project.
 - **Feedback, problems and ideas:** [open an issue](https://github.com/mayank-sarathe/VisionPath-Showcase/issues/new/choose) on this page, or write in the Discord. The feedback form inside the app opens the same issue form. There is no e-mail address for the project. Issues are public, so please leave out private details.
 - **Research, pilots and partnerships:** message the developer on [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) or on Discord. If you teach orientation and mobility, or work with blind and low-vision people, your advice is very welcome.
 - **Safety and security reports:** contact the developer privately, on LinkedIn or by a direct message on Discord. Please do not post the details in public.
