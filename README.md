@@ -83,7 +83,7 @@ VisionPath is built by **one person**, as a student project. If you think a cane
 - **Tell someone who should know.** A mobility instructor, a teacher at a school for the blind, an eye hospital, an NGO. Their advice shapes the trials.
 - **Share what does not work.** If you are blind or have low vision, or care for someone who is, tell the developer what a cane like this must never get wrong.
 - **Follow** [Instagram](https://www.instagram.com/dynamic_mack) and [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) for progress.
-- **Donate.** [Sponsor me on GitHub](https://github.com/sponsors/mayank-sarathe), once or monthly, or [donate in India with Razorpay](https://razorpay.me/@mayanksarathe5518) by UPI or card. It is always optional and never unlocks anything. The button inside the VisionPath app will follow in a later build.
+- **Donate.** [Sponsor me on GitHub](https://github.com/sponsors/mayank-sarathe), once or monthly, or [donate in India with Razorpay](https://razorpay.me/@mayanksarathe5518) by UPI or card. Both links are live. It is always optional and never unlocks anything, and the money goes to test hardware, sensors and the time that goes into the next cane. The Donate row inside the VisionPath app is not in the current build yet; it will follow in a later one.
 
 </td>
 </tr>
