@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=LINKEDIN&message=FOLLOW&color=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="Follow on LinkedIn"></a>
   <a href="#support-visionpath"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SUPPORT&message=VISIONPATH&color=FF3B30&logo=githubsponsors&logoColor=white" alt="Support VisionPath"></a>
   <a href="https://github.com/sponsors/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SPONSOR&message=ON+GITHUB&color=EA4AAA&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
-  <a href="https://razorpay.me/@mayanksarathe5518"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=DONATE&message=UPI+%2F+CARD&color=0C7AE2&logo=razorpay&logoColor=white" alt="Donate by UPI or card with Razorpay"></a>
+  <a href="https://razorpay.me/@imayanksarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=DONATE&message=UPI+%2F+CARD&color=0C7AE2&logo=razorpay&logoColor=white" alt="Donate by UPI or card with Razorpay"></a>
 </p>
 
 <p align="center">
@@ -83,7 +83,7 @@ VisionPath is built by **one person**, as a student project. If you think a cane
 - **Tell someone who should know.** A mobility instructor, a teacher at a school for the blind, an eye hospital, an NGO. Their advice shapes the trials.
 - **Share what does not work.** If you are blind or have low vision, or care for someone who is, tell the developer what a cane like this must never get wrong.
 - **Follow** [Instagram](https://www.instagram.com/dynamic_mack) and [LinkedIn](https://www.linkedin.com/in/mayank-sarathe) for progress.
-- **Donate.** [Sponsor me on GitHub](https://github.com/sponsors/mayank-sarathe), once or monthly, or [donate in India with Razorpay](https://razorpay.me/@mayanksarathe5518) by UPI or card. Both links are live. It is always optional and never unlocks anything, and the money goes to test hardware, sensors and the time that goes into the next cane. The Donate row inside the VisionPath app is not in the current build yet; it will follow in a later one.
+- **Donate.** [Sponsor me on GitHub](https://github.com/sponsors/mayank-sarathe), once or monthly, or [donate in India with Razorpay](https://razorpay.me/@imayanksarathe) by UPI or card. Both links are live. It is always optional and never unlocks anything, and the money goes to test hardware, sensors and the time that goes into the next cane. The Donate row inside the VisionPath app is not in the current build yet; it will follow in a later one.
 
 </td>
 </tr>
